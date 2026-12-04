@@ -25,7 +25,7 @@ def get_model(path, modified_time):
 
 
 st.title("🧠 NeuroSight")
-st.caption("AI-powered brain MRI classification with ResNet18 transfer learning")
+st.caption("AI-powered brain MRI classification with ResNet18 transfer learning made by Pratyaksh")
 st.warning("For research and education only. This is not a medical diagnosis and does not replace a doctor.")
 
 if not MODEL_PATH.exists():
