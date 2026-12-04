@@ -1,0 +1,13 @@
+# Install PyTorch with CUDA FIRST (see README.md), then: pip install -r requirements.txt
+torch
+torchvision
+numpy
+pillow
+scikit-learn
+matplotlib
+pandas
+tqdm
+streamlit
+notebook
+ipykernel
+ipywidgets
